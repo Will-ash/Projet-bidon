@@ -45,6 +45,9 @@
         <mxCell id="PMqL1cKkfRr_c3KYgnFc-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="102 tests analysables" vertex="1">
           <mxGeometry height="40" width="120" x="660" y="340" as="geometry" />
         </mxCell>
+        <mxCell id="PMqL1cKkfRr_c3KYgnFc-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;Les questions :&amp;nbsp;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;- l&#39;humidité du sol a t-elle augmenté durant les mois&lt;/div&gt;&lt;div&gt;- Y a t-il des groupes de points qui n&#39;ont pas eu les même évolutions ?&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Est-il possible de tracer des profils d&#39;humidité cohérent ?&lt;/div&gt;&lt;div&gt;- Selon l&#39;humidité, est-il possible d&#39;utiliser l&#39;application Beerkan ?&lt;/div&gt;&lt;div&gt;- Est-il possible de réaliser des groups selon l&#39;observation des courbes d&#39;infiltration ? A quoi peuvent être lié ces groupes ? (humidité/culture/densité)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="275" x="115" y="10" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

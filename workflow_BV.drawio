@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="ARtEAAVUtahCpS-Zw6I_">
-    <mxGraphModel dx="1776" dy="1088" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1241" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -97,6 +97,9 @@
         </mxCell>
         <mxCell id="HKBS974hxrVQhx41K83F-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;shadow=1;strokeColor=none;fillColor=none;" value="&lt;u&gt;Projet : releve_humidite_densite&lt;/u&gt;" vertex="1">
           <mxGeometry height="30" width="180" x="1310" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="HKBS974hxrVQhx41K83F-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;shadow=1;strokeColor=none;fillColor=none;" value="Copier les nouvelles lignes" vertex="1">
+          <mxGeometry height="30" width="160" x="320" y="400" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
